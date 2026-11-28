@@ -30,10 +30,10 @@ Add the technologies actually used in this project:
 ## 💻 Getting Started
 
 1. Clone this repository:
-  git clone [https://github.com/Dharam97/Cse-326-Project.git]
+  git clone https://github.com/KriishVashisht/campus-notice-management
 2. Open the project folder.
 
-3. Open `index.html` in your browser.
+3. Open `notice.html` in your browser.
 
 ## 🎯 Project Objective
 
@@ -48,7 +48,5 @@ The objective of NoticeBoard is to simplify academic communication by providing 
 - Responsive mobile experience.
 
 ## 👨‍💻👨‍💻 Team Members
-*   Aditya Sagar
-*   Dharamveer Kumar
-*   Utkarsh Shuklaa
-*   Mannat Bhadwal
+*Pradhyuman Rana
+*Krish Vashisht
